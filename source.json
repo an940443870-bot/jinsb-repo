@@ -1,5 +1,15 @@
 {
   "name": "My jinsb Repo",
   "author": "Me",
-  "tweaks": []
+  "tweaks": [
+    {
+      "name": "TestPlugin",
+      "id": "com.me.testplugin",
+      "version": "1.0",
+      "author": "Me",
+      "description": "Test log",
+      "category": "Status Bar",
+      "url": "https://raw.githubusercontent.com/an940443870-bot/jinsb-repo/main/test.js"
+    }
+  ]
 }
