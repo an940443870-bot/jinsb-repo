@@ -1,0 +1,7 @@
+{
+  "name": "TestPlugin",
+  "id": "com.me.testplugin",
+  "version": "1.0",
+  "author": "Me",
+  "description": "Test log"
+}
